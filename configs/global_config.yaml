@@ -1,0 +1,8 @@
+{
+  "database": {
+    "path": "custody/ledger.db"
+  },
+  "telemetry": {
+    "heartbeat_interval_seconds": 5
+  }
+}
